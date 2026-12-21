@@ -2,6 +2,8 @@
 
 > 汇总自 9 个技能源的方法提炼：boss-cli、agentbay boss-job-search、boss-job-recommand (CDP)、ai-job-hunter、job-hunter-new2、liepin-cli、liepin-job-hunter、tiandao-job-hunter、job-advisor。
 
+> **使用边界（先读）**：以下方法只供用户本人求职取数。**登录/扫码由用户本人在自己的设备上完成，凭据只留本地、不写入 skill / 对话 / 文档、不外发；不绕过验证码与登录墙；不并行轰炸；遇到风控、403 或平台提示立即停止，退回 `92-job-search.md` 的方式 3 检索式或让用户人工导出。** 抓到的岗位数据只用于当次求职，不转卖、不作其他用途；平台条款优先于本文。
+
 ## 一、方式1：CLI 工具
 
 ### boss-cli（BOSS直聘，最完整的结构化方案）

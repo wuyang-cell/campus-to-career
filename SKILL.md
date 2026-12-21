@@ -6,7 +6,7 @@ description: "Use when a college student from freshman year to recent graduate n
 description_zh: "从大一到大四的求职全链路决策工具：阶段规划、基础岗位通用技能、方向与非对口就业、简历、城市排名、投递、模拟面试、落脚租房、劳动合同与试用期、个人现金流。"
 description_en: "End-to-end career launch guide for college students and recent graduates: stage planning, baseline job skills, direction and non-major job paths, resumes, city ranking, applications, mock interviews, housing, contracts, probation, and cash flow."
 category: career
-version: "3.8.0"
+version: "3.8.1"
 disable-model-invocation: false
 user-invocable: true
 tags: ["求职", "大学生", "大一", "大二", "大三", "大四", "非对口就业", "专业就业面窄", "基础岗位技能", "简历", "模拟面试", "择城", "租房", "劳动合同", "试用期", "理财", "大专", "专升本"]
@@ -254,6 +254,8 @@ agent_created: true
 | 【会推翻】 | 具体条件 + 出现之后改走哪一步 | 写"看情况""因人而异"；或写成免责声明 |
 
 **不合格的处理不是删掉重来，是退回去补那一格**——四个字段缺一个，整段就不成立，因为缺的那格通常正是用户最需要的那句。
+
+**用户直接问「你建议我选哪个」时**：可以给推荐，但开头标明「**这是我的偏好，不是结论**」，并写清它建立在哪几个数／假设上、什么情况会推翻它；不写"你应该"。
 
 ### 6.4 措辞约定
 
