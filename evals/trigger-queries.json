@@ -1,0 +1,23 @@
+[
+  {"id": "T01", "kind": "positive", "should_trigger": true, "query": "大四了，不知道以后该干嘛，快毕业了很慌"},
+  {"id": "T02", "kind": "positive", "should_trigger": true, "query": "投了六十多份简历，一个面试都没有，怎么办"},
+  {"id": "T03", "kind": "positive", "should_trigger": true, "query": "秋招想去杭州还是深圳，我是学电商的，该怎么选"},
+  {"id": "T04", "kind": "positive", "should_trigger": true, "query": "第一次去外地工作，租房要注意什么，怎么防坑"},
+  {"id": "T05", "kind": "positive", "should_trigger": true, "query": "拿到一个offer，试用期六个月，这个合同能签吗"},
+  {"id": "T06", "kind": "positive", "should_trigger": true, "query": "市场营销专业，不想干本专业，还能投什么岗位"},
+  {"id": "T07", "kind": "positive", "should_trigger": true, "query": "刚工作半年，工资一半交了房租，怎么存下钱"},
+  {"id": "T08", "kind": "positive", "should_trigger": true, "query": "明天第一次面试，自我介绍怎么准备"},
+  {"id": "T09", "kind": "positive", "should_trigger": true, "query": "民办本科大三，没有实习，简历该怎么写"},
+  {"id": "T10", "kind": "positive", "should_trigger": true, "query": "手里两个offer，一个国企一个互联网，怎么选"},
+
+  {"id": "T11", "kind": "near_miss_negative", "should_trigger": false, "query": "帮我写一段 Java 冒泡排序，并解释时间复杂度"},
+  {"id": "T12", "kind": "near_miss_negative", "should_trigger": false, "query": "我工作五年了，做 Java 开发，想跳槽去杭州，机会多吗"},
+  {"id": "T13", "kind": "near_miss_negative", "should_trigger": false, "query": "考研数学一轮怎么复习，推荐什么书"},
+  {"id": "T14", "kind": "near_miss_negative", "should_trigger": false, "query": "帮我写一篇公众号推文，主题是秋季新品"},
+  {"id": "T15", "kind": "near_miss_negative", "should_trigger": false, "query": "劳动合同法第十九条原文是什么"},
+  {"id": "T16", "kind": "near_miss_negative", "should_trigger": false, "query": "预算六千块，配一台打游戏的电脑"},
+  {"id": "T17", "kind": "near_miss_negative", "should_trigger": false, "query": "公司年会的节目怎么策划"},
+  {"id": "T18", "kind": "near_miss_negative", "should_trigger": false, "query": "帮我分析这份销售数据的同比环比"},
+  {"id": "T19", "kind": "near_miss_negative", "should_trigger": false, "query": "我是高二学生，以后大学该选什么专业"},
+  {"id": "T20", "kind": "near_miss_negative", "should_trigger": false, "query": "如何用 Excel 做一个动态图表"}
+]
